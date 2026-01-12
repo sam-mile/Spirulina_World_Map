@@ -1,0 +1,5 @@
+matplotlib>=3.7
+geopy>=2.4
+adjustText>=1.1
+tqdm>=4.66
+cartopy>=0.22

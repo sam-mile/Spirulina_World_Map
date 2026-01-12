@@ -1,0 +1,19 @@
+group,scale,taxon,query,label,fallbacks
+commercial,country,,USA,United States,United States; United States of America
+commercial,country,,China,China,
+commercial,country,,India,India,
+commercial,country,,Japan,Japan,
+commercial,country,,Thailand,Thailand,
+commercial,country,,Myanmar,Myanmar,Burma
+commercial,country,,France,France,
+commercial,country,,Spain,Spain,
+commercial,country,,Mexico,Mexico,
+commercial,country,,Chile,Chile,
+noncommercial,site,Arthrospira platensis,"Lake Chad, Chad",Lake Chad,Chad Lake; Lake Chad Africa
+noncommercial,site,Arthrospira fusiformis,"Lake Bogoria, Kenya",Lake Bogoria,Bogoria Lake Kenya; Lake Bogoria Rift Valley
+noncommercial,site,Limnospira maxima,"Lake Texcoco, Mexico",Lake Texcoco,Texcoco Lake Mexico City; Lake Texcoco Basin
+noncommercial,site,Arthrospira platensis,"Lonar Lake, India",Lonar Lake,Lonar Crater Lake Maharashtra India
+noncommercial,site,Arthrospira platensis,"Great Salt Lake, USA",Great Salt Lake,Great Salt Lake Utah
+noncommercial,site,Arthrospira platensis,"Arenguadi Lake, Chad",Lake Arenguadi,Arenguadi Chad; Lake Arenguadi Africa
+noncommercial,site,Arthrospira fusiformis,"Lake Nakuru, Kenya",Lake Nakuru,Nakuru Lake Kenya
+noncommercial,site,Arthrospira platensis,"Soap Lake, USA",Soap Lake,Soap Lake Washington USA
